@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/2N_SpisovaSluzba/v17
+/.vs
+/SpisovaSluzba.Api/bin/Debug/net8.0
+/SpisovaSluzba.Api/obj
+/SpisovaSluzba.Application/bin/Debug/net8.0
+/SpisovaSluzba.Application/obj/Debug/net8.0
+/SpisovaSluzba.Application.Tests/bin/Debug/net8.0
+/SpisovaSluzba.Application.Tests/obj
+/SpisovaSluzba.Contract/bin/Debug/net8.0
+/SpisovaSluzba.Contract/obj
